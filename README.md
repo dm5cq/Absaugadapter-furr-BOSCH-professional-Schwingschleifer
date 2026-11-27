@@ -39,6 +39,11 @@ Durch den 45°-Bogen führt der Schlauch nach hinten vom Schleifer weg und stör
 
 Die Muffen sind für 34 mm ausgelegt. Je nach Drucker und Material kann der Sitz etwas strammer oder lockerer ausfallen. Dann im Slicer um 1 bis 2 % skalieren.
 
+## Urheber
+
+**Idee und Design: Simon Kaiser**
+Veröffentlicht von Stefan J. Kaiser DM5CQ / OE8KKS
+
 Kein Originalteil von Bosch. Konstruiert in Autodesk Fusion.
 
 ---
@@ -76,13 +81,18 @@ Thanks to the 45° elbow, the hose runs back and away from the sander and stays 
 
 The sockets are designed for 34 mm. Depending on your printer and material, the fit may be a little tighter or looser. If so, scale the model by 1 to 2 % in your slicer.
 
+## Credits
+
+**Idea and design: Simon Kaiser**
+Published by Stefan J. Kaiser DM5CQ / OE8KKS
+
 Not an original Bosch part. Designed in Autodesk Fusion.
 
 ---
 
 ## Lizenz / License
 
-© 2026 Stefan J. Kaiser DM5CQ / OE8KKS
+© 2026 Simon Kaiser (Idee und Design / idea and design), veröffentlicht von / published by Stefan J. Kaiser DM5CQ / OE8KKS
 
 Dieses Projekt steht unter der Lizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de): Nutzung, Nachdruck und Änderung sind erlaubt, aber **nicht kommerziell**, mit Namensnennung und unter gleichen Bedingungen.
 
